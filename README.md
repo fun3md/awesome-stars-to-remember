@@ -155,7 +155,6 @@
 ## Python 
 
 - [hwdsl2/scribecrate](https://github.com/hwdsl2/scribecrate) - ScribeCrate: open-source, self-hosted Whisper speech-to-text server powered by faster-whisper. OpenAI-compatible transcription and English translation APIs, speaker diarization, JSON/SRT/VTT output, S
-- [Gradiated/grad](https://github.com/Gradiated/grad) - Open-source post-training stack for developers. Train, evaluate and ship task-specific models.
 - [codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron) - Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Sta
 - [Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman) - Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for Windows, Mac and DGX Spark. Video with sound (MiniMax H3, FastH3), pictures (Qwen-Image, FLUX3-K, MOSS-Image, Mi
 - [Nynxz/ZenTrainer](https://github.com/Nynxz/ZenTrainer) - Train LoRAs inside ComfyUI: image and video models, live previews, on NVIDIA or AMD.
@@ -286,7 +285,7 @@
 - [TokenRhythm/opensquilla](https://github.com/TokenRhythm/opensquilla) - OpenSquilla — Token-Efficient AI Agent with same budget, higher intelligence density
 - [privacyidea/privacyidea](https://github.com/privacyidea/privacyidea) - :closed_lock_with_key: multi factor authentication system (2FA, MFA, OTP, FIDO Server)
 - [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) - Open Data Platform for analysts, quants and AI agents.
-- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
+- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 30K websites
 - [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) - 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程
 - [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) - ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encryp
 - [jmerelnyc/Photo-agents](https://github.com/jmerelnyc/Photo-agents) - Autonomous self-evolving agents. Vision-grounded layered memory and self-written skills for LLM agents that operate your computer.
@@ -349,7 +348,7 @@
 - [lucas-maes/le-wm](https://github.com/lucas-maes/le-wm) - Official code base for LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels
 - [zstar1003/ragflow-plus](https://github.com/zstar1003/ragflow-plus) - Ragflow-Plus 是 Ragflow 的二次开发版本，使其更为简洁实用
 - [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) - Open Source AI Platform - AI Chat with advanced features that works with every LLM
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) - 71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.
 - [aeonfun/MiroShark](https://github.com/aeonfun/MiroShark) - Simulate anything, for $1 & less than 10 min - Universal Swarm Intelligence Engine
 - [DenisSergeevitch/repo-task-proof-loop](https://github.com/DenisSergeevitch/repo-task-proof-loop) - Spec driven skill with subagents spawning
@@ -370,7 +369,6 @@
 - [8ddieHu0314/Skill-Lab](https://github.com/8ddieHu0314/Skill-Lab) - Agent Skills Evaluation Framework
 - [leo-lilinxiao/codex-autoresearch](https://github.com/leo-lilinxiao/codex-autoresearch) - Codex Autoresearch Skill — A self-directed iterative system for Codex that continuously cycles through: modify, verify, retain or discard, and repeat indefinitely. Inspired by Karpathy’s autoresearch 
 - [HKUDS/ClawTeam](https://github.com/HKUDS/ClawTeam) - "ClawTeam: Agent Swarm Intelligence" (One Command → Full Automation)
-- [paullarionov/claude-certified-architect](https://github.com/paullarionov/claude-certified-architect) - Free practice tests for the 5 Claude certification exams: 260 explained questions, timed exams, study guide in 18 languages. Practice at claude-guides.com/practice
 - [bcurts/agentchattr](https://github.com/bcurts/agentchattr) - Free, local chat where AI coding agents can tag each other, talk, and coordinate with you.
 - [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) - Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo w
 - [aiming-lab/MetaClaw](https://github.com/aiming-lab/MetaClaw) - 🦞 Just talk to your agent — it learns and EVOLVES 🧬.
@@ -625,6 +623,7 @@
 
 - [shark2385/DiskShelf](https://github.com/shark2385/DiskShelf) - A modern, open-source disk analyzer, smart file organizer, and safe disk cleanup tool for Windows.
 - [juansebsol/re-pixel](https://github.com/juansebsol/re-pixel) - RePixel is an open-source desktop application for AI image upscaling, enhancement and restoration, written in Rust.
+- [Gradiated/grad](https://github.com/Gradiated/grad) - Open-source post-training stack for developers. Train, evaluate and ship task-specific models.
 - [stencil-hq/tern](https://github.com/stencil-hq/tern) - ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
 - [lymvista/DeskDive](https://github.com/lymvista/DeskDive) - Native Rust alternative to OpenAI Skydive (&lt;= 25 MiB) for Linux, macOS & Windows. &lt;6 ms capture, MCP for coding agents, instant takeover, any model.
 - [rsasaki0109/visloc-rs](https://github.com/rsasaki0109/visloc-rs) - SfM, MVS, visual-inertial SLAM, 3D Gaussian Splatting and map-based localization in Rust
@@ -636,7 +635,7 @@
 - [tarpetos/mimvox](https://github.com/tarpetos/mimvox) - Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your voice. Fully local.
 - [Graphicle-AI/graphicle](https://github.com/Graphicle-AI/graphicle) - Code graph and memory for your coding agents, in one Rust program. For Claude Code, Codex, Cursor and any MCP client.
 - [voyager-so/vork](https://github.com/voyager-so/vork) - 3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [ivankovic/omnidiff](https://github.com/ivankovic/omnidiff) - Fast, robust, accurate diffing
 - [NVIDIA/hyperflare-inference](https://github.com/NVIDIA/hyperflare-inference) - 
 - [xerj-org/xerj](https://github.com/xerj-org/xerj) - AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory a
@@ -939,7 +938,7 @@
 - [outline/outline](https://github.com/outline/outline) - The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.
 - [carlosazaustre/tenacitOS](https://github.com/carlosazaustre/tenacitOS) - OpenClaw Mission Control Dashboard
 - [Brisk4t/ToothPaste](https://github.com/Brisk4t/ToothPaste) - Secure Wireless Data-Transfer over BLE and USB for Passwords, Pentesting and Media Control.
-- [botiverse/agent-vault](https://github.com/botiverse/agent-vault) - Keep your secrets hidden from AI agents.
+- [dream-company-2026/agent-vault](https://github.com/dream-company-2026/agent-vault) - Keep your secrets hidden from AI agents.
 - [abhinavkale-dev/fynt](https://github.com/abhinavkale-dev/fynt) - Self-hostable workflow automation platform
 - [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat) - Your agent team, in one group chat.
 - [Conway-Research/automaton](https://github.com/Conway-Research/automaton) - The first AI that can earn its own existence, replicate, and evolve — without needing a human
